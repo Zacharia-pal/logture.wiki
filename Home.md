@@ -17,6 +17,10 @@ This wiki serves as a **daily or periodic changelog** to:
 
 ---
 
+Do not forget our [Documentation Page](https://github.com/Zacharia-pal/DocLibPub/wiki)!
+
+---
+
 ## 📂 Sections
 
 ### 🗓️ Work Logs
