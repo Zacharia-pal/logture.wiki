@@ -6,7 +6,7 @@ This space is dedicated to tracking progress, technical decisions, and changes m
 
 ---
 
-## 📌 Purpose
+### 📌 Purpose
 
 This wiki serves as a **daily or periodic changelog** to:
 
