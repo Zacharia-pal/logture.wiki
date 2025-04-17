@@ -6,7 +6,7 @@ This space is dedicated to tracking progress, technical decisions, and changes m
 
 ---
 
-### 📌 Purpose
+## 📌 Purpose
 
 This wiki serves as a **daily or periodic changelog** to:
 
@@ -17,7 +17,7 @@ This wiki serves as a **daily or periodic changelog** to:
 
 ---
 
-## Do not forget our [Documentation Page](https://github.com/Zacharia-pal/DocLibPub/wiki)!
+### Do not forget our [Documentation Page](https://github.com/Zacharia-pal/DocLibPub/wiki)!
 
 ---
 
