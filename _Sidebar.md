@@ -1,1 +1,1 @@
-
+## Find All you need on the [Home](https://github.com/Zacharia-pal/logture/wiki) Page!
