@@ -25,7 +25,7 @@ This wiki serves as a **daily or periodic changelog** to:
 
 ### 🗓️ Work Logs
 
-- [Change Logs](https://github.com/Zacharia-pal/logture/wiki/Change-Logs)
+- [Change Logs (Monthly)](https://github.com/Zacharia-pal/logture/wiki/Change-Logs)
 
 ### ⚙️ Technical Notes
 
