@@ -9,6 +9,7 @@
 * Diving into **DAGs (Airflow)** for advanced automation logic.
 * Working with **Jira** to resolve **Backbone Work Sync** bugs and permission issues.
 * In contact with **Atlassian support** for solving legacy account problems impacting sync.
+* Repo transfer blocked due to **collaborator seat limits**, pending decision from **Filip Heens**.
 
 ---
 
@@ -62,6 +63,11 @@ Significant issues encountered with **Jira Backbone Work Sync**, specifically:
 * Issue returned, likely tied to recent **Atlassian update**.
 
 Despite the app showing all permissions as active, this might be a **backend bug** or a **sync inconsistency** on **Vortex’s side**. A **joint session** with them is advised to trace permission propagation and confirm app integration integrity.
+
+---
+
+### 🔄 GitHub Repository Transfer
+Currently blocked from proceeding with a GitHub repo transfer due to a lack of available collaborator seats. Awaiting feedback and decision from Filip Heens to move forward.
 
 ---
 
