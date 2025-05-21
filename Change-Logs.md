@@ -70,6 +70,7 @@ Despite the app showing all permissions as active, this might be a **backend bug
 Currently blocked from proceeding with a GitHub repo transfer due to a lack of available collaborator seats. Awaiting feedback and decision from Filip Heens to move forward.
 
 ---
+---
 
 ## 🗓️ Update: 17/04/2025
 
